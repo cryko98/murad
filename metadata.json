@@ -1,0 +1,6 @@
+{
+  "name": "The White Bull",
+  "description": "The official memecoin website for The White Bull ($MURAD) on Solana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
