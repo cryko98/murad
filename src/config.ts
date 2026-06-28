@@ -4,7 +4,7 @@ export const CONFIG = {
   contractAddress: "Hd8zNRuJoYiMF6qEYGthB6P1R7oEubkBy2Lj9DaJpump",
   
   // Social links (placeholders for now, easily editable by the user)
-  telegramUrl: "https://t.me/TheWhiteBullSol", 
+  telegramUrl: "https://t.me/WHITEBULLMURAD", 
   twitterUrl: "https://x.com/MustStopMurad",
   pumpFunUrl: "https://pump.fun/coin/Hd8zNRuJoYiMF6qEYGthB6P1R7oEubkBy2Lj9DaJpump",
   dexScreenerUrl: "https://dexscreener.com/solana/Hd8zNRuJoYiMF6qEYGthB6P1R7oEubkBy2Lj9DaJpump",
